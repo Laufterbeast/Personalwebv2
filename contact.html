@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        img {
+            max-width: 700px;
+            height: auto;
+            display: block;
+            margin: 14px auto;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h1>Contact Me</h1>
+        <p>Feel free to reach out to me through the form below or via my social media.</p>
+        <form action="#" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            
+            <button type="submit">Send</button>
+        </form>
+        <p>Alternatively, you can contact me via email: <a href="mailto:joeylaufter@att.net">joeylaufter@att.net</a></p>
+        <img src="dangle.jpeg" alt="Kane Picture">
+        <div class="map-video-container">
+            <div class="map-container">
+                <h2>Indiana University Bloomington</h2>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97664.35814058342!2d-86.5835688307877!3d39.16532524946867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x886c66a92a75a76f%3A0x1c66de87a1c796ba!2sIndiana%20University%20Bloomington!5e0!3m2!1sen!2sus!4v1708181031234!5m2!1sen!2sus"
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="utf-8">
+                <meta name="viewport" content="width=device-width,initial-scale=1">
+                <title>Contact Joey Laufter</title>
+                <meta name="description" content="Email, LinkedIn, GitHub, and a contact form to reach Joey.">
+                <link rel="stylesheet" href="css/style.css">
+                </head>
+            <body>
+                <a class="skip-link" href="#main">Skip to main content</a>
+                <header>
+                    <div class="site-nav">
+                        <div class="site-title">Joey Laufter</div>
+                        <nav class="primary" aria-label="Primary">
+                            <a href="index.html">Home</a>
+                            <a href="about.html">About Me</a>
+                            <a href="resume.html">Resume</a>
+                            <a href="projects.html">Projects</a>
+                            <a href="contact.html" class="active" aria-current="page">Contact</a>
+                        </nav>
+                    </div>
+                </header>
+
+                <main id="main" class="container">
+                    <section class="card" aria-labelledby="contact-title">
+                        <h1 id="contact-title">Contact</h1>
+                        <p>If you'd like to get in touch, you can email me directly or use the contact form below.</p>
+                        <p>Email: <a href="mailto:joeylaufter@att.net">joeylaufter@att.net</a></p>
+                        <p>LinkedIn: <a href="https://www.linkedin.com/in/joseph-laufter/" target="_blank" rel="noopener">Joseph Laufter</a></p>
+                        <p>GitHub: <a href="#" target="_blank" rel="noopener">github.com/yourusername</a></p>
+
+                        <form id="contact-form" action="#" method="post" novalidate>
+                            <label for="name">Name</label>
+                            <input id="name" name="name" type="text" required>
+
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" required>
+
+                            <label for="subject">Subject</label>
+                            <input id="subject" name="subject" type="text" required>
+
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+
+                            <button type="submit">Send Message</button>
+                            <p id="form-status" class="muted" role="status" aria-live="polite"></p>
+                        </form>
+
+                    </section>
+                </main>
+
+                <footer class="site-footer">
+                    <div class="card">
+                        <p>&copy; 2025 Joey Laufter. All Rights Reserved.</p>
+                    </div>
+                </footer>
+
+                <script>
+                    // Basic client-side form handling to show a visual confirmation (non-persistent)
+                    document.getElementById('contact-form').addEventListener('submit', function(e){
+                        e.preventDefault();
+                        const form = e.target;
+                        if(!form.checkValidity()){
+                            document.getElementById('form-status').textContent = 'Please fill out all required fields correctly.';
+                            return;
+                        }
+                        document.getElementById('form-status').textContent = 'Thank you — your message has been noted (this is a demo).';
+                        form.reset();
+                    });
+                </script>
+            </body>
+            </html>
